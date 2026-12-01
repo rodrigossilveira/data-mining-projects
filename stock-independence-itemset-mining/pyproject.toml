@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stock-independence-itemset-mining"
+version = "0.2.0"
+description = "Discovering asymmetric co-movements and stock independence on the Brazilian equity market (B3) via frequent itemset mining (FP-Growth)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Rodrigo Silveira" }]
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "mlxtend>=0.23",
+    "yfinance>=0.2.50",
+    "pyarrow>=14.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "networkx>=3.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ipykernel>=6.29",
+    "nbconvert>=7.16",
+    "nbformat>=5.10",
+    "jupyter>=1.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stock_independence"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

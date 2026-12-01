@@ -1,0 +1,57 @@
+ticker,symbol,company,sector
+BOVA11.SA,BOVA11,iShares Ibovespa Fundo de Indice,Benchmark
+ITUB4.SA,ITUB4,Itau Unibanco,Financials
+BBDC4.SA,BBDC4,Banco Bradesco,Financials
+BBAS3.SA,BBAS3,Banco do Brasil,Financials
+SANB11.SA,SANB11,Banco Santander Brasil,Financials
+BPAC11.SA,BPAC11,BTG Pactual,Financials
+B3SA3.SA,B3SA3,B3 S.A.,Financials
+BBSE3.SA,BBSE3,BB Seguridade,Financials
+ITSA4.SA,ITSA4,Itausa,Financials
+PETR4.SA,PETR4,Petrobras,Energy & Petrochemicals
+PRIO3.SA,PRIO3,PRIO,Energy & Petrochemicals
+CSAN3.SA,CSAN3,Cosan,Energy & Petrochemicals
+UGPA3.SA,UGPA3,Ultrapar,Energy & Petrochemicals
+VBBR3.SA,VBBR3,Vibra Energia,Energy & Petrochemicals
+BRKM5.SA,BRKM5,Braskem,Energy & Petrochemicals
+VALE3.SA,VALE3,Vale,Mining & Materials
+GGBR4.SA,GGBR4,Gerdau,Mining & Materials
+GOAU4.SA,GOAU4,Metalurgica Gerdau,Mining & Materials
+CSNA3.SA,CSNA3,CSN,Mining & Materials
+USIM5.SA,USIM5,Usiminas,Mining & Materials
+SUZB3.SA,SUZB3,Suzano,Mining & Materials
+KLBN11.SA,KLBN11,Klabin,Mining & Materials
+EQTL3.SA,EQTL3,Equatorial Energia,Utilities
+EGIE3.SA,EGIE3,Engie Brasil,Utilities
+CPFE3.SA,CPFE3,CPFL Energia,Utilities
+CMIG4.SA,CMIG4,Cemig,Utilities
+TAEE11.SA,TAEE11,Taesa,Utilities
+SBSP3.SA,SBSP3,Sabesp,Utilities
+ENGI11.SA,ENGI11,Energisa,Utilities
+LREN3.SA,LREN3,Lojas Renner,Consumer & Retail
+MGLU3.SA,MGLU3,Magazine Luiza,Consumer & Retail
+RADL3.SA,RADL3,Raia Drogasil,Consumer & Retail
+ASAI3.SA,ASAI3,Assai Atacadista,Consumer & Retail
+ABEV3.SA,ABEV3,Ambev,Consumer & Retail
+HYPE3.SA,HYPE3,Hypera Pharma,Consumer & Retail
+ALPA4.SA,ALPA4,Alpargatas,Consumer & Retail
+WEGE3.SA,WEGE3,WEG,Industrials & Transport
+RENT3.SA,RENT3,Localiza,Industrials & Transport
+RAIL3.SA,RAIL3,Rumo,Industrials & Transport
+POMO4.SA,POMO4,Marcopolo,Industrials & Transport
+TUPY3.SA,TUPY3,Tupy,Industrials & Transport
+ECOR3.SA,ECOR3,EcoRodovias,Industrials & Transport
+MULT3.SA,MULT3,Multiplan,Real Estate
+CYRE3.SA,CYRE3,Cyrela,Real Estate
+EZTC3.SA,EZTC3,EZTEC,Real Estate
+MRVE3.SA,MRVE3,MRV Engenharia,Real Estate
+VIVT3.SA,VIVT3,Telefonica Brasil,Telecom & Tech
+TIMS3.SA,TIMS3,TIM Brasil,Telecom & Tech
+TOTS3.SA,TOTS3,TOTVS,Telecom & Tech
+LWSA3.SA,LWSA3,Locaweb,Telecom & Tech
+RDOR3.SA,RDOR3,Rede D'Or,Healthcare & Agribusiness
+HAPV3.SA,HAPV3,Hapvida,Healthcare & Agribusiness
+FLRY3.SA,FLRY3,Fleury,Healthcare & Agribusiness
+SLCE3.SA,SLCE3,SLC Agricola,Healthcare & Agribusiness
+BEEF3.SA,BEEF3,Minerva Foods,Healthcare & Agribusiness
+SMTO3.SA,SMTO3,Sao Martinho,Healthcare & Agribusiness
