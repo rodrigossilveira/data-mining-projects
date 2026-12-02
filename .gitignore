@@ -9,3 +9,9 @@ dist/
 build/
 .DS_Store
 Thumbs.db
+AGENTS.md
+agents.md
+.agents/
+.agent/
+CLAUDE.md
+GEMINI.md
